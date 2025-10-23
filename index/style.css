@@ -1,0 +1,161 @@
+body
+{
+   /* text-align: right;*/
+    background-color: #F3F2FE;
+    
+}
+li{
+    list-style-type: none;
+    margin: 1.3em 0.8em;
+   
+}
+ul li a:hover:not(.active)
+{
+    color: #ffffff;
+    padding-bottom: 10px;
+    border-bottom: 5px inset rgb(255, 255, 255);
+    transition: 0.5s;
+}
+ul{
+    
+    display: flex;
+    justify-content: flex-start;
+    margin-top: -8px;
+    border-bottom: 3px inset #F3F2FE;
+    background-color: #09B0EA;
+    border: 20px solid #F3F2FE;
+    
+   
+} 
+ul li a{
+    font-size: 150%;
+    margin: 20px 10px;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    margin: 0;
+    padding: 0;
+    
+}
+
+ul li img {
+    width: 100%; /* عرض الصورة */
+    height: 100%; /* ارتفاع الصورة */
+    margin-left: 10px; 
+}
+ul li img:hover
+{
+    animation: animateBg 5s linear infinite;
+}
+@keyframes animateBg{
+    100%{
+        filter:hue-rotate(360deg);
+    }
+}
+    
+
+
+.active
+{
+    color: #000000;
+    padding: 10px;
+    margin: 10px ;
+    border-radius: 20px 10px;
+    border: 5px inset #000000
+}
+.active:hover
+{
+    color: #ffffff;
+    padding-bottom: 10px;
+    border: 5px inset rgb(255, 255, 255);
+    transition: 1s;
+}
+
+/*================================================================*/
+.Ex{
+    display:flex;
+  flex-wrap: wrap;
+}
+/*.container
+{
+    
+    max-width: 25%;
+    max-height: 300px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+    border: 2px solid ;
+    border-color: #09B0EA;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin: 5px;
+}
+.img-wrapper{
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    justify-content: center;
+    
+}
+
+.img-wrapper img{
+    width: 50%;
+    height: auto;
+}*/
+
+
+.img-wrapper .A:hover
+{
+    animation: animateBg 1s linear infinite;
+}
+@keyframes animateBg{
+    100%{
+        filter:hue-rotate(360deg);
+    }
+}
+
+
+
+.container {
+    /*display: flex;
+    flex-wrap: wrap;*/
+    justify-content: center;
+    margin-top: 20px;
+    background-color: rgb(255, 255, 255);
+}
+
+.img-wrapper {
+    margin: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: #fff;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.img-wrapper img {
+    width: 150px;
+    height: auto;
+    border-radius: 5px;
+    
+}
+
+.caption {
+    text-align:center;
+    font-size: 100%;
+    color: #333;
+}
+/*----------------------------------------------------------------*/
+
+.AYMAN_V7x{
+    text-align: center;
+    font-style: italic;
+    font-size: 100%;
+    color: #000000;
+    margin-top: 10px;
+}
+.b{
+    color: #09B0EA;
+    
+   
+}
